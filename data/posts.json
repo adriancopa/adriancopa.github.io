@@ -1,5 +1,42 @@
 [
   {
+    "slug": "bodega-llena",
+    "fecha": "2026-11-30",
+    "titulo": "Bodega llena.",
+    "resumen": "No es mala suerte. Es lo que pasa cuando el inventario se maneja por costumbre y no por consumo real. Las 5 causas más comunes: 1️⃣ Se compra por lo que se vendió, no por lo que se va a vender 2️⃣ Los mínimos y máximos s…",
+    "etiquetas": [
+      "Inventarios y logística",
+      "Costos y rentabilidad"
+    ],
+    "cuerpo": [
+      "No es mala suerte. Es lo que pasa cuando el inventario se maneja por costumbre y no por consumo real.",
+      "Las 5 causas más comunes:",
+      "1️⃣ Se compra por lo que se vendió, no por lo que se va a vender",
+      "2️⃣ Los mínimos y máximos se fijaron hace años y nadie los revisa",
+      "3️⃣ El proveedor exige lotes mínimos y se compra de más",
+      "4️⃣ El sistema dice una cosa y la bodega otra (no hay exactitud)",
+      "5️⃣ Se cuenta todo una vez al año, cuando ya es tarde",
+      "Cómo corregirlo, paso a paso:",
+      "✅ Clasifica ABC: unos pocos ítems (los A) concentran la mayor parte del valor. Empieza por ellos.",
+      "✅ Revisa mínimos y máximos de los A cada mes.",
+      "✅ Cuenta los A cada semana (inventario cíclico) para que el sistema y la bodega coincidan.",
+      "✅ Separa dos listas: sobrestock (mover, devolver o liquidar) y faltantes (buscar la causa antes de comprar urgente).",
+      "✅ Compra con el consumo real de las últimas semanas más las ventas esperadas.",
+      "El inventario correcto no es el más bajo.",
+      "Es el que cubre tu demanda con el menor dinero parado.",
+      "Una pregunta para empezar hoy:",
+      "¿Qué porcentaje de tu inventario no se movió en los últimos 90 días?",
+      "Si no lo sabes, ese es el primer número que debes conseguir.",
+      "​",
+      "​",
+      "​",
+      "​"
+    ],
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7533108066578317312/",
+    "fuente": "linkedin"
+  },
+  {
     "slug": "vendes-mas-y-la-utilidad-no-crece",
     "fecha": "2026-11-28",
     "titulo": "Vendes más y la utilidad no crece.",
