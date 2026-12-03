@@ -1,5 +1,41 @@
 [
   {
+    "slug": "tu-bodega-es-dinero-guardado-en-cajas",
+    "fecha": "2026-12-03",
+    "titulo": "Tu bodega es dinero guardado en cajas.",
+    "resumen": "Y mientras esa plata duerme en estantes, la empresa pide préstamos para pagar sueldos y proveedores. Se puede liberar caja del inventario en 90 días, sin parar la operación: 📅 Días 1 a 30 · DIAGNOSTICAR ✅ Valoriza todo e…",
+    "etiquetas": [
+      "Inventarios y logística",
+      "Costos y rentabilidad"
+    ],
+    "cuerpo": [
+      "Y mientras esa plata duerme en estantes, la empresa pide préstamos para pagar sueldos y proveedores.",
+      "Se puede liberar caja del inventario en 90 días, sin parar la operación:",
+      "📅 Días 1 a 30 · DIAGNOSTICAR",
+      "✅ Valoriza todo el inventario en bolivianos (no en unidades)",
+      "✅ Clasifica por última salida: 0-90, 90-180, 180-365 y más de un año sin movimiento",
+      "✅ Calcula la cobertura en días de cada ítem A: cuántos días de consumo tienes guardados",
+      "📅 Días 31 a 60 · ACTUAR",
+      "✅ Frena las compras de todo ítem con cobertura excesiva",
+      "✅ Con el stock sin movimiento: devolver al proveedor, vender con descuento, usar en otro producto o dar de baja",
+      "✅ Renegocia lotes mínimos y plazos: comprar menos veces cuesta menos que guardar de más",
+      "📅 Días 61 a 90 · SOSTENER",
+      "✅ Nuevos mínimos y máximos para los ítems A",
+      "✅ Compra según consumo real, no por costumbre",
+      "✅ Un tablero semanal con 3 números: valor del inventario, cobertura en días y % sin movimiento",
+      "Una regla que ahorra discusiones: lo que no se movió en un año difícilmente se moverá. Decide qué hacer con eso hoy, no el próximo cierre de gestión.",
+      "Cada boliviano liberado es un boliviano que no necesitas pedir prestado.",
+      "¿Cuántos días de cobertura tiene tu inventario hoy?",
+      "​",
+      "​",
+      "​",
+      "​"
+    ],
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534183539781550081/",
+    "fuente": "linkedin"
+  },
+  {
     "slug": "la-merma-que-nadie-mide-se-llama-normal",
     "fecha": "2026-12-02",
     "titulo": "La merma que nadie mide se llama \"normal\".",
