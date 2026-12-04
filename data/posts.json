@@ -1,5 +1,45 @@
 [
   {
+    "slug": "una-compra-urgente-siempre-sale-cara-precio-sin-negociar-fle",
+    "fecha": "2026-12-04",
+    "titulo": "Una compra urgente siempre sale cara: precio sin negociar, flete express, proveedor que no era …",
+    "resumen": "Y casi siempre se pudo evitar. Faltó una cuenta que se hace en 5 minutos por material. Un MRP básico, en Excel, responde 4 preguntas: 1️⃣ ¿Cuánto necesito? (plan de producción × lista de materiales) 2️⃣ ¿Cuánto tengo? (s…",
+    "etiquetas": [
+      "Inventarios y logística",
+      "Costos y rentabilidad"
+    ],
+    "cuerpo": [
+      "Y casi siempre se pudo evitar. Faltó una cuenta que se hace en 5 minutos por material.",
+      "Un MRP básico, en Excel, responde 4 preguntas:",
+      "1️⃣ ¿Cuánto necesito? (plan de producción × lista de materiales)",
+      "2️⃣ ¿Cuánto tengo? (stock disponible, no el del sistema sin contar)",
+      "3️⃣ ¿Cuánto ya viene en camino? (órdenes de compra abiertas)",
+      "4️⃣ ¿Cuánto debo comprar y cuándo?",
+      "La cuenta:",
+      "Necesidad neta = necesidad − stock − en camino",
+      "Fecha del pedido = fecha en que lo necesitas − tiempo de entrega del proveedor − colchón",
+      "Ejemplo ilustrativo:",
+      "Necesito 1.000 kg · tengo 300 · vienen 200 → compro 500 kg.",
+      "Si el proveedor tarda 10 días y dejas 5 de colchón, pides 15 días antes.",
+      "Para que funcione:",
+      "✅ Plan de producción congelado por una semana",
+      "✅ Listas de materiales actualizadas (receta real, no la de hace dos años)",
+      "✅ Inventario exacto en los materiales críticos",
+      "✅ Tiempos de entrega reales por proveedor, medidos y no supuestos",
+      "✅ Correrlo cada semana, con una orden de compra con fecha para cada necesidad",
+      "3 errores que lo rompen: recetas desactualizadas, tiempos de entrega \"de catálogo\" y un plan que cambia todos los días.",
+      "No necesitas un ERP caro para empezar. Necesitas disciplina semanal y 4 columnas.",
+      "¿Cuántas compras urgentes tuvo tu empresa el mes pasado?",
+      "​",
+      "​",
+      "​",
+      "​"
+    ],
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534553350294581249/",
+    "fuente": "linkedin"
+  },
+  {
     "slug": "tu-bodega-es-dinero-guardado-en-cajas",
     "fecha": "2026-12-03",
     "titulo": "Tu bodega es dinero guardado en cajas.",
