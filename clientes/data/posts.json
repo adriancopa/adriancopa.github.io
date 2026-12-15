@@ -1,5 +1,34 @@
 [
   {
+    "slug": "los-camiones-tardaban-4-horas-en-cargarse",
+    "fecha": "2026-12-14",
+    "titulo": "Los camiones tardaban 4 horas en cargarse.",
+    "resumen": "El chofer llegaba temprano, estacionaba en el andén y esperaba. Mientras tanto, en el almacén, dos personas buscaban pallets con una lista en papel. Nadie estaba de brazos cruzados. Todos corrían. Y aun así, 4 horas. Cua…",
+    "etiquetas": [
+      "Inventarios y logística",
+      "Producción y mejora continua"
+    ],
+    "cuerpo": [
+      "El chofer llegaba temprano, estacionaba en el andén y esperaba. Mientras tanto, en el almacén, dos personas buscaban pallets con una lista en papel.",
+      "Nadie estaba de brazos cruzados. Todos corrían. Y aun así, 4 horas.",
+      "Cuando lo miramos de cerca, el problema no era la gente. Era el método:",
+      "• El pedido se armaba recién cuando llegaba el camión.",
+      "• Los productos no tenían ubicación fija; se buscaban de memoria.",
+      "• Los documentos se preparaban al final.",
+      "Lo que cambiamos:",
+      "-El pedido se prepara el día anterior y queda listo en una zona marcada.",
+      "-Cada producto tiene su lugar, y cada lugar su producto.",
+      "-Un mismo procedimiento de despacho para todos los turnos.",
+      "-Documentos listos antes de que llegue el camión.",
+      "Resultado: de 4 horas a 0,5 horas por camión. Sin contratar más gente.",
+      "Lo que aprendí: cuando un proceso es lento, la primera tentación es pedir más manos. Casi siempre lo que falta es orden.",
+      "¿Cuánto tarda hoy en cargarse un camión en tu empresa?"
+    ],
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538271717777952768/",
+    "fuente": "linkedin"
+  },
+  {
     "slug": "maquina-nueva-o-mejor-metodo",
     "fecha": "2026-12-07",
     "titulo": "¿Máquina nueva o mejor método?",
